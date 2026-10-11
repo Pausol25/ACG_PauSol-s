@@ -11,12 +11,14 @@
 
 #include "shapes/sphere.h"
 #include "shapes/infiniteplan.h"
+#include "shapes/square.h"
 
 #include "cameras/ortographic.h"
 #include "cameras/perspective.h"
 
 #include "shaders/intersectionshader.h"
 #include "shaders/depthshader.h"
+#include "shaders/normalshader.h"
 
 
 #include "materials/phong.h"
@@ -196,11 +198,12 @@ void PaintImage(Film* film)
             std::cout << ".";
 
         for (size_t col = 0; col < resX; col++)
-        { 
-            //CHANGE...()
-            Vector3D random_color = Vector3D((double)rand() / RAND_MAX, (double)rand() / RAND_MAX, (double)rand() / RAND_MAX);            
-            film->setPixelValue(col,lin, random_color);
-           
+        {
+            Vector3D pixelColor(
+                static_cast<double>(col) / resX,
+                static_cast<double>(lin) / resY,
+                0.0);
+            film->setPixelValue(col, lin, pixelColor);
         }
     }
 }
@@ -220,10 +223,13 @@ int main()
     Vector3D bgColor(0.0, 0.0, 0.0); // Background color (for rays which do not intersect anything)
     Vector3D intersectionColor(1,0,0);
     
-    //First Assignment
-    Shader *shader = new IntersectionShader (intersectionColor, bgColor);
-    //Shader *depthshader = new DepthShader (intersectionColor,7.5f, bgColor);
-    //(... normal, whitted) ...
+    //Task 2
+    //Shader *shader = new IntersectionShader(intersectionColor, bgColor);
+    //Task 3
+    //Shader *shader = new DepthShader(Vector3D(0, 1, 0), 7.5, bgColor);
+    //Task 4
+    Shader *shader = new NormalShader(bgColor);
+    //(... whitted) ...
 
   
 
@@ -239,11 +245,11 @@ int main()
     //---------------------------------------------------------------------------
 
     //Paint Image ONLY TASK 1
-    PaintImage(film);
+    //PaintImage(film);
 
     // Launch some rays! TASK 2,3,...   
     auto start = high_resolution_clock::now();
-    //raytrace(cam, shader, film, myScene.objectsList, myScene.LightSourceList);
+    raytrace(cam, shader, film, myScene.objectsList, myScene.LightSourceList);
     auto stop = high_resolution_clock::now();
 
     
@@ -260,4 +266,3 @@ int main()
     std::cout << "\n\n" << std::endl;
     return 0;
 }
-
