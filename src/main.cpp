@@ -1,6 +1,7 @@
 //UPF - ACG - 2026_27
 #include <iostream>
 #include <algorithm>
+#include <cmath>
 
 #include "core/film.h"
 #include "core/matrix4x4.h"
@@ -19,10 +20,13 @@
 #include "shaders/intersectionshader.h"
 #include "shaders/depthshader.h"
 #include "shaders/normalshader.h"
+#include "shaders/whittedintegrator.h"
 
 
 #include "materials/phong.h"
 #include "materials/emissive.h"
+#include "materials/mirror.h"
+#include "materials/transmissive.h"
 
 #include <chrono>
 
@@ -30,6 +34,29 @@ using namespace std::chrono;
 
 typedef std::chrono::duration<double, std::milli> durationMs;
 
+double linearToSrgb(double value)
+{
+    value = std::clamp(value, 0.0, 1.0);
+    if (value <= 0.0031308)
+        return 12.92 * value;
+
+    return 1.055 * std::pow(value, 1.0 / 2.4) - 0.055;
+}
+
+void encodeFilmForBmp(Film* film)
+{
+    for (size_t row = 0; row < film->getHeight(); ++row)
+    {
+        for (size_t col = 0; col < film->getWidth(); ++col)
+        {
+            Vector3D color = film->getPixelValue(col, row);
+            color.x = static_cast<float>(linearToSrgb(color.x));
+            color.y = static_cast<float>(linearToSrgb(color.y));
+            color.z = static_cast<float>(linearToSrgb(color.z));
+            film->setPixelValue(col, row, color);
+        }
+    }
+}
 
 void buildSceneCornellBox(Camera*& cam, Film*& film,
     Scene myScene)
@@ -45,19 +72,15 @@ void buildSceneCornellBox(Camera*& cam, Film*& film,
     /* ********* */
     /* Materials */
     /* ********* */
-    Material* redDiffuse = new Phong(Vector3D(0.7, 0.2, 0.3), Vector3D(0, 0, 0), 100);
-    Material* greenDiffuse = new Phong(Vector3D(0.2, 0.7, 0.3), Vector3D(0, 0, 0), 100);
+    Material* redDiffuse = new Phong(Vector3D(0.8, 0.1, 0.12), Vector3D(0, 0, 0), 100);
+    Material* greenDiffuse = new Phong(Vector3D(0.1, 0.8, 0.12), Vector3D(0, 0, 0), 100);
     Material* greyDiffuse = new Phong(Vector3D(0.8, 0.8, 0.8), Vector3D(0, 0, 0), 100);      
     Material* blueGlossy_20 = new Phong(Vector3D(0.2, 0.3, 0.5), Vector3D(0.8, 0.7, 0.5), 20);
-    Material* blueGlossy_80 = new Phong(Vector3D(0.2, 0.3, 0.5), Vector3D(0.8, 0.7, 0.5), 80);
-    Material* cyandiffuse = new Phong(Vector3D(0.2, 0.8, 0.8), Vector3D(0, 0, 0), 100);
 
     //Task 5.3
-    //Material* mirror = new Mirror();
+    Material* mirror = new Mirror();
     //Task 5.4
-    //Material* transmissive = new Transmissive(0.7);
-
-
+    Material* transmissive = new Transmissive(0.7);
     /* ******* */
     /* Objects */
     /* ******* */
@@ -85,15 +108,15 @@ void buildSceneCornellBox(Camera*& cam, Film*& film,
 
     Matrix4x4 sphereTransform2;
     sphereTransform2 = Matrix4x4::translate(Vector3D(-1.5, -offset + 3*radius, 4));
-    Shape* s2 = new Sphere(radius, sphereTransform2, blueGlossy_80);
+    Shape* s2 = new Sphere(radius, sphereTransform2, transmissive);
 
-    Shape* square = new Square(Vector3D(offset + 0.999, -offset-0.2, 3.0), Vector3D(0.0, 4.0, 0.0), Vector3D(0.0, 0.0, 2.0), Vector3D(-1.0, 0.0, 0.0), cyandiffuse);
+    Shape* square = new Square(Vector3D(offset + 0.999, -offset-0.2, 3.0), Vector3D(0.0, 4.0, 0.0), Vector3D(0.0, 0.0, 2.0), Vector3D(-1.0, 0.0, 0.0), mirror);
 
     myScene.AddObject(s1);
     myScene.AddObject(s2);
     myScene.AddObject(square);
 
-    PointLightSource* myPointLight = new PointLightSource(Vector3D(0, 2.5, 3.0), Vector3D(2.0));
+    PointLightSource* myPointLight = new PointLightSource(Vector3D(0, 1.6, 3.0), Vector3D(16.0));
     myScene.AddPointLight(myPointLight);
 
 }
@@ -228,8 +251,9 @@ int main()
     //Task 3
     //Shader *shader = new DepthShader(Vector3D(0, 1, 0), 7.5, bgColor);
     //Task 4
-    Shader *shader = new NormalShader(bgColor);
-    //(... whitted) ...
+    //Shader *shader = new NormalShader(bgColor);
+    //Task 5
+    Shader *shader = new WhittedIntegrator(bgColor);
 
   
 
@@ -239,8 +263,8 @@ int main()
     Camera* cam;
     Scene myScene;
     //Create Scene Geometry and Illumiantion
-    buildSceneSphere(cam, film, myScene); //Task 2,3,4;
-    //buildSceneCornellBox(cam, film, myScene); //Task 5
+    //buildSceneSphere(cam, film, myScene); //Task 2,3,4;
+    buildSceneCornellBox(cam, film, myScene); //Task 5
 
     //---------------------------------------------------------------------------
 
@@ -255,9 +279,11 @@ int main()
     
 
     // Save the final result to file
-    std::cout << "\n\nSaving the result to file output.bmp\n" << std::endl;
-    film->save();
+    std::cout << "\n\nSaving the linear result to file output.exr\n" << std::endl;
     film->saveEXR();
+    encodeFilmForBmp(film);
+    std::cout << "Saving the sRGB result to file output.bmp\n" << std::endl;
+    film->save();
 
     float durationS = (durationMs(stop - start) / 1000.0).count() ;
     std::cout <<  "FINAL_TIME(s): " << durationS << std::endl;
