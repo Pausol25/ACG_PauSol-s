@@ -13,7 +13,7 @@ rho_d(Kd_), Ks(Ks_), alpha(alpha_){}
 
 Vector3D Phong::getReflectance(const Vector3D& n, const Vector3D& wo,
     const Vector3D& wi) const {
-    constexpr double pi = 3.14159265358979323846;
+    constexpr double pi = 3.1416;
 
     const Vector3D reflectionDirection = 2.0 * dot(n, wi) * n - wi;
     const double specularAlignment = std::max(0.0, dot(wo, reflectionDirection));

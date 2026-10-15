@@ -76,11 +76,9 @@ void buildSceneCornellBox(Camera*& cam, Film*& film,
     Material* greenDiffuse = new Phong(Vector3D(0.1, 0.8, 0.12), Vector3D(0, 0, 0), 100);
     Material* greyDiffuse = new Phong(Vector3D(0.8, 0.8, 0.8), Vector3D(0, 0, 0), 100);      
     Material* blueGlossy_20 = new Phong(Vector3D(0.2, 0.3, 0.5), Vector3D(0.8, 0.7, 0.5), 20);
-
-    //Task 5.3
     Material* mirror = new Mirror();
-    //Task 5.4
     Material* transmissive = new Transmissive(0.7);
+
     /* ******* */
     /* Objects */
     /* ******* */
@@ -206,6 +204,8 @@ void raytrace(Camera* &cam, Shader* &shader, Film* &film,
 
 
 //------------TASK 1---------------------//
+
+
 void PaintImage(Film* film)
 {
     unsigned int sizeBar = 40;
@@ -216,8 +216,7 @@ void PaintImage(Film* film)
     // Main Image Loop
     for (size_t lin = 0; lin < resY; lin++)
     {
-        // Show progression
-        if (lin % (resY / sizeBar) == 0)
+        if (resY >= sizeBar && lin % (resY / sizeBar) == 0)
             std::cout << ".";
 
         for (size_t col = 0; col < resX; col++)
@@ -231,6 +230,7 @@ void PaintImage(Film* film)
     }
 }
 
+
 int main()
 {
     std::string separator     = "\n----------------------------------------------\n";
@@ -242,36 +242,13 @@ int main()
     film = new Film(720, 512);
 
 
-    // Declare the shader
-    Vector3D bgColor(0.0, 0.0, 0.0); // Background color (for rays which do not intersect anything)
-    Vector3D intersectionColor(1,0,0);
-    
-    //Task 2
-    //Shader *shader = new IntersectionShader(intersectionColor, bgColor);
-    //Task 3
-    //Shader *shader = new DepthShader(Vector3D(0, 1, 0), 7.5, bgColor);
-    //Task 4
-    //Shader *shader = new NormalShader(bgColor);
-    //Task 5
-    Shader *shader = new WhittedIntegrator(bgColor);
+    Vector3D bgColor(0.0);
+    Shader* shader = new WhittedIntegrator(bgColor);
 
-  
-
-    // Build the scene---------------------------------------------------------
-    // 
-    // Declare pointers to all the variables which describe the scene
     Camera* cam;
     Scene myScene;
-    //Create Scene Geometry and Illumiantion
-    //buildSceneSphere(cam, film, myScene); //Task 2,3,4;
-    buildSceneCornellBox(cam, film, myScene); //Task 5
+    buildSceneCornellBox(cam, film, myScene);
 
-    //---------------------------------------------------------------------------
-
-    //Paint Image ONLY TASK 1
-    //PaintImage(film);
-
-    // Launch some rays! TASK 2,3,...   
     auto start = high_resolution_clock::now();
     raytrace(cam, shader, film, myScene.objectsList, myScene.LightSourceList);
     auto stop = high_resolution_clock::now();
