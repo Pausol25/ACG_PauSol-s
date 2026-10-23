@@ -139,8 +139,7 @@ Vector3D WhittedIntegrator::computeColor(const Ray &r, const std::vector<Shape*>
 
         const Vector3D incidentRadiance = pointLight->getIntensity() /
             (distanceToLight * distanceToLight);
-        outgoingRadiance += material.getReflectance(normal, wo, wi) *
-            incidentRadiance * cosine;
+        outgoingRadiance += material.getReflectance(normal, wo, wi) * incidentRadiance * cosine;
     }
 
     return outgoingRadiance;
