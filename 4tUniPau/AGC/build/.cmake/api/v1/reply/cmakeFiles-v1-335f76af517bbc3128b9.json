@@ -1,0 +1,363 @@
+{
+	"globsDependent" : 
+	[
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/main.cpp"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/*.h",
+			"listDirectories" : true,
+			"paths" : []
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/cameras/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/cameras/camera.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/cameras/ortographic.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/cameras/perspective.cpp"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/cameras/*.h",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/cameras/camera.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/cameras/ortographic.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/cameras/perspective.h"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/bitmap.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/eqsolver.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/film.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/hemisphericalsampler.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/intersection.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/matrix4x4.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/ray.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/scene.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/utils.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/vector3d.cpp"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/*.h",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/bitmap.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/eqsolver.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/film.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/hemisphericalsampler.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/intersection.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/matrix4x4.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/ray.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/scene.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/specular.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/tinyexr.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/utils.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/core/vector3d.h"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/lightsources/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/lightsources/arealightsource.cpp"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/lightsources/*.h",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/lightsources/arealightsource.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/lightsources/lightsource.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/lightsources/pointlightsource.h"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/emissive.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/material.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/mirror.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/phong.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/transmissive.cpp"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/*.h",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/emissive.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/material.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/mirror.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/phong.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/materials/transmissive.h"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/areadirectintegrator.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/depthshader.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/hemisphericaldirectintegrator.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/intersectionshader.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/neeintegrator.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/normalshader.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/pathtracingintegrator.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/shader.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/whittedintegrator.cpp"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/*.h",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/areadirectintegrator.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/depthshader.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/hemisphericaldirectintegrator.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/intersectionshader.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/neeintegrator.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/normalshader.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/pathtracingintegrator.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/shader.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shaders/whittedintegrator.h"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/*.cpp",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/infiniteplan.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/shape.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/sphere.cpp",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/square.cpp"
+			]
+		},
+		{
+			"expression" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/*.h",
+			"listDirectories" : true,
+			"paths" : 
+			[
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/infiniteplan.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/shape.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/sphere.h",
+				"C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing/src/shapes/square.h"
+			]
+		}
+	],
+	"inputs" : 
+	[
+		{
+			"path" : "CMakeLists.txt"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/build/CMakeFiles/3.31.3/CMakeSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInitialize.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Windows-Initialize.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/build/CMakeFiles/3.31.3/CMakeCCompiler.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/build/CMakeFiles/3.31.3/CMakeCXXCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeSystemSpecificInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeGenericSystem.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeInitializeConfigs.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Windows.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/WindowsPaths.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Windows-MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Windows-MSVC.cmake"
+		},
+		{
+			"isGenerated" : true,
+			"path" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/build/CMakeFiles/3.31.3/CMakeRCCompiler.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeRCInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC-C.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeCXXInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeLanguageInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/MSVC-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Compiler/CMakeCommonCompilerMacros.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Windows-MSVC-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Windows-MSVC.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/CMakeCommonLanguageInclude.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCXXLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Internal/CMakeCommonLinkerInformation.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC-CXX.cmake"
+		},
+		{
+			"isCMake" : true,
+			"isExternal" : true,
+			"path" : "C:/Program Files/CMake/share/cmake-3.31/Modules/Platform/Linker/Windows-MSVC.cmake"
+		}
+	],
+	"kind" : "cmakeFiles",
+	"paths" : 
+	{
+		"build" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/build",
+		"source" : "C:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing"
+	},
+	"version" : 
+	{
+		"major" : 1,
+		"minor" : 1
+	}
+}

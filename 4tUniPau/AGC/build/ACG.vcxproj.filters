@@ -1,0 +1,240 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\main.cpp">
+      <Filter>src</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\cameras\camera.cpp">
+      <Filter>src\cameras</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\cameras\ortographic.cpp">
+      <Filter>src\cameras</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\cameras\perspective.cpp">
+      <Filter>src\cameras</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\bitmap.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\eqsolver.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\film.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\hemisphericalsampler.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\intersection.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\matrix4x4.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\ray.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\scene.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\utils.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\vector3d.cpp">
+      <Filter>src\core</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\lightsources\arealightsource.cpp">
+      <Filter>src\lightsources</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\emissive.cpp">
+      <Filter>src\materials</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\material.cpp">
+      <Filter>src\materials</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\mirror.cpp">
+      <Filter>src\materials</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\phong.cpp">
+      <Filter>src\materials</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\transmissive.cpp">
+      <Filter>src\materials</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\areadirectintegrator.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\depthshader.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\hemisphericaldirectintegrator.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\intersectionshader.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\neeintegrator.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\normalshader.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\pathtracingintegrator.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\shader.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\whittedintegrator.cpp">
+      <Filter>src\shaders</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shapes\infiniteplan.cpp">
+      <Filter>src\shapes</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shapes\shape.cpp">
+      <Filter>src\shapes</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shapes\sphere.cpp">
+      <Filter>src\shapes</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shapes\square.cpp">
+      <Filter>src\shapes</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\cameras\camera.h">
+      <Filter>src\cameras</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\cameras\ortographic.h">
+      <Filter>src\cameras</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\cameras\perspective.h">
+      <Filter>src\cameras</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\bitmap.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\eqsolver.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\film.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\hemisphericalsampler.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\intersection.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\matrix4x4.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\ray.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\scene.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\specular.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\tinyexr.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\utils.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\core\vector3d.h">
+      <Filter>src\core</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\lightsources\arealightsource.h">
+      <Filter>src\lightsources</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\lightsources\lightsource.h">
+      <Filter>src\lightsources</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\lightsources\pointlightsource.h">
+      <Filter>src\lightsources</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\emissive.h">
+      <Filter>src\materials</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\material.h">
+      <Filter>src\materials</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\mirror.h">
+      <Filter>src\materials</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\phong.h">
+      <Filter>src\materials</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\materials\transmissive.h">
+      <Filter>src\materials</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\areadirectintegrator.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\depthshader.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\hemisphericaldirectintegrator.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\intersectionshader.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\neeintegrator.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\normalshader.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\pathtracingintegrator.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\shader.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shaders\whittedintegrator.h">
+      <Filter>src\shaders</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shapes\infiniteplan.h">
+      <Filter>src\shapes</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shapes\shape.h">
+      <Filter>src\shapes</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shapes\sphere.h">
+      <Filter>src\shapes</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\src\shapes\square.h">
+      <Filter>src\shapes</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\pauuu\Desktop\4tUniPau\AGC\ACG_RayTracing\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="src">
+      <UniqueIdentifier>{0038152E-497C-3076-AAFB-3E57EA3E1FE3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\cameras">
+      <UniqueIdentifier>{1FE3BCD9-C079-3651-8711-879805210D1E}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\core">
+      <UniqueIdentifier>{E1B40958-6DD3-3A63-BB30-3E954B2D3F86}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\lightsources">
+      <UniqueIdentifier>{D6A385C4-41A1-3FC2-AE6F-1FB549A0AC05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\materials">
+      <UniqueIdentifier>{46BC55E7-DCB0-3C5A-AD07-920ED8410354}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\shaders">
+      <UniqueIdentifier>{41111D08-92B5-3DA6-BF50-D8D7492FD3B1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="src\shapes">
+      <UniqueIdentifier>{E129928A-88AA-3F84-9EA4-B12809CB1801}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

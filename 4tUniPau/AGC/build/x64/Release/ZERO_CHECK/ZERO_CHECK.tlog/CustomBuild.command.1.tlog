@@ -1,0 +1,10 @@
+^C:\USERS\PAUUU\DESKTOP\4TUNIPAU\AGC\BUILD\CMAKEFILES\4B2142995EF00C17BB74E8E17E605F9D\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/pauuu/Desktop/4tUniPau/AGC/ACG_RayTracing -BC:/Users/pauuu/Desktop/4tUniPau/AGC/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/pauuu/Desktop/4tUniPau/AGC/build/ACG.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,3 @@
+C:/Users/pauuu/Desktop/4tUniPau/AGC/build/CMakeFiles/ACG.dir
+C:/Users/pauuu/Desktop/4tUniPau/AGC/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/pauuu/Desktop/4tUniPau/AGC/build/CMakeFiles/ZERO_CHECK.dir
