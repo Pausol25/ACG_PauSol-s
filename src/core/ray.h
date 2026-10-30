@@ -19,7 +19,7 @@ public:
     Ray();
     Ray(const Vector3D &ori, const Vector3D &dir,
         size_t dep = 0, double start = Epsilon,
-        double end = INFINITY);
+        double end = INFINITY, bool specularBounce_ = false);
     // Member functions
     std::string toString() const;
 
@@ -29,8 +29,7 @@ public:
     mutable double minT; //
     mutable double maxT; //
     size_t depth;        // Ray depth (or number of bounces)
-
-    //FILL(..) Extra data for Path Tracing
+    bool specularBounce; // Whether the previous surface event was specular
 
 };
 
